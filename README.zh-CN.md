@@ -6,7 +6,7 @@
 涵盖算法可视化、函数测试台、数学与物理仿真、光学工作台、媒体处理与通用编解码。
 每个工具都由纯逻辑核心（可脱离界面独立自测）、Tk/Matplotlib 界面与独立 Readme 构成。
 
-![manager](utils/screenshots/manager.png)
+![manager](utils/screenshots/manager_zh.png)
 
 | 词云（`wordCloud`） | 电子云（`electronCloud`） | 图追踪（`graphTrace`） |
 |---|---|---|

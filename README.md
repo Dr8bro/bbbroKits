@@ -10,9 +10,9 @@ view, and its own Readme.
 
 ![manager](utils/screenshots/manager.png)
 
-| Word cloud (`wordCloud`) | Electron cloud (`electronCloud`) | Graph trace (`graphTrace`) |
+| Mandelbrot (`mandelbrot`) | Electron cloud (`electronCloud`) | Graph trace (`graphTrace`) |
 |---|---|---|
-| <img src="utils/screenshots/wordCloud.png" width="280"> | <img src="utils/screenshots/electronCloud.png" width="280"> | <img src="utils/screenshots/graphTrace.png" width="280"> |
+| <img src="utils/screenshots/mandelbrot.png" width="280"> | <img src="utils/screenshots/electronCloud.png" width="280"> | <img src="utils/screenshots/graphTrace.png" width="280"> |
 
 More representative screenshots (33 in total): [utils/screenshots](utils/screenshots/screenshotsReadme.md).
 
